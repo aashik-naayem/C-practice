@@ -1,14 +1,10 @@
-class Solution {
-public:
-    int findValidPair(string s) {
-        int n = s.length();
+#include <iostream>
 
-        for (int i = 0; i < n; i++) {
-            if (s[i] == s[n - i - 1]) {
-                return i;
-            }
-        }
+int main() {
+    double num1, num2;
+    char op;
 
-        return -1;
-    }
-};
+    std::cout << "Enter first number: ";
+    std::cin >> num1;
+
+     
